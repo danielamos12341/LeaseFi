@@ -1,4 +1,3 @@
-
 ## Overview
 
 LeaseFi is a decentralized asset leasing platform built on Stacks blockchain using Clarity smart contracts. The system enables equipment owners to rent out their assets using locked tokens as collateral, creating a trustless and transparent leasing ecosystem.
